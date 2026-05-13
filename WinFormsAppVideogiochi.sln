@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11626.88
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFormsAppVideogiochi", "WinFormsAppVideogiochi\WinFormsAppVideogiochi.csproj", "{ED44DB7B-36CA-61A6-6442-38020570C019}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibraryVideogiochi", "ClassLibraryVideogiochi\ClassLibraryVideogiochi.csproj", "{78E50246-E0D7-4023-98EC-6A73478A99EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED44DB7B-36CA-61A6-6442-38020570C019}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED44DB7B-36CA-61A6-6442-38020570C019}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED44DB7B-36CA-61A6-6442-38020570C019}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED44DB7B-36CA-61A6-6442-38020570C019}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78E50246-E0D7-4023-98EC-6A73478A99EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78E50246-E0D7-4023-98EC-6A73478A99EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78E50246-E0D7-4023-98EC-6A73478A99EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78E50246-E0D7-4023-98EC-6A73478A99EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3BE066F-23F3-4ED8-9245-8D78FCD28B98}
+	EndGlobalSection
+EndGlobal

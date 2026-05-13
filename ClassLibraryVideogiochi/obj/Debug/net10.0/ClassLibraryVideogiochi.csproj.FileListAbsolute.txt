@@ -1,0 +1,11 @@
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\bin\Debug\net10.0\ClassLibraryVideogiochi.deps.json
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\bin\Debug\net10.0\ClassLibraryVideogiochi.dll
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\bin\Debug\net10.0\ClassLibraryVideogiochi.pdb
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ClassLibraryVideogiochi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ClassLibraryVideogiochi.AssemblyInfoInputs.cache
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ClassLibraryVideogiochi.AssemblyInfo.cs
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ClassLibraryVideogiochi.csproj.CoreCompileInputs.cache
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ClassLibraryVideogiochi.dll
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\refint\ClassLibraryVideogiochi.dll
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ClassLibraryVideogiochi.pdb
+C:\Users\sacch\Desktop\Scuola\4A INF\Pentamestre\Informatica\Compiti\C#\Es_7\WinFormsAppVideogiochi\ClassLibraryVideogiochi\obj\Debug\net10.0\ref\ClassLibraryVideogiochi.dll

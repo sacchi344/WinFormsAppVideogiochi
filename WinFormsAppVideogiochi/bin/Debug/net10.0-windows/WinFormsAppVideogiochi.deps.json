@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "WinFormsAppVideogiochi/1.0.0": {
+        "dependencies": {
+          "ClassLibraryVideogiochi": "1.0.0"
+        },
+        "runtime": {
+          "WinFormsAppVideogiochi.dll": {}
+        }
+      },
+      "ClassLibraryVideogiochi/1.0.0": {
+        "runtime": {
+          "ClassLibraryVideogiochi.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WinFormsAppVideogiochi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClassLibraryVideogiochi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
